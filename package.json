@@ -6,7 +6,8 @@
         "dev": "next dev",
         "build": "next build",
         "start": "next start",
-        "lint": "next lint"
+        "lint": "next lint",
+        "optimize-images": "(test -x .venv/bin/python && .venv/bin/python scripts/optimize_images.py) || python3 scripts/optimize_images.py"
     },
     "dependencies": {
         "next": "^15.5.25",

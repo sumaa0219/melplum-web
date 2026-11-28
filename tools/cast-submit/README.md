@@ -29,7 +29,8 @@
 3. `deploy/public/` をこのリポジトリ直下に上書きコピー
 4. `python3 scripts/merge_cast_settings.py --settings <展開先>/settings.json --dry-run` で差分確認
 5. `--dry-run` を外して実行（`src/data/cast.ts.bak` ができる）
-6. `npm run dev` で /cast と詳細ページを確認 → コミット → Vercel デプロイ
+6. `npm run optimize-images` で画像の軽量版（WebP）を作る（新しい・差し替えた画像だけ作られる）
+7. `npm run dev` で /cast と詳細ページを確認 → コミット → Vercel デプロイ
 
 ## サイト側の変更（2026-11-19）
 

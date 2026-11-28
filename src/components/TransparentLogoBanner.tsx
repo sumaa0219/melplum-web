@@ -66,6 +66,7 @@ export default function TransparentLogoBanner({
         alt="めるぷらむ プラムちゃんCAFE"
         width={900}
         height={480}
+        sizes="(max-width: 768px) 100vw, 900px"
         className="relative z-10 w-full h-auto"
         priority={priority}
       />

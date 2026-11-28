@@ -100,6 +100,7 @@ function Lightbox({
           alt={photo.caption}
           width={photo.width}
           height={photo.height}
+          sizes="100vw"
           className="mx-auto max-h-[80vh] w-auto h-auto rounded-2xl shadow-xl"
         />
         <figcaption className="text-center text-white text-sm font-bold mt-3">
@@ -165,6 +166,7 @@ export default function GalleryClient() {
                     alt={alt}
                     width={600}
                     height={400}
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
@@ -219,6 +221,7 @@ export default function GalleryClient() {
                   alt={p.caption}
                   width={p.width}
                   height={p.height}
+                  sizes="(max-width: 768px) 50vw, 33vw"
                   loading="lazy"
                   className="w-full h-auto group-hover:scale-105 transition-transform duration-500"
                 />

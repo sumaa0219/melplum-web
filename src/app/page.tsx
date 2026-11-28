@@ -364,6 +364,7 @@ export default function HomePage() {
               alt="めるぷらむ イベントポスター"
               width={500}
               height={700}
+              sizes="(max-width: 768px) 100vw, 500px"
               className="w-full h-auto"
             />
           </div>

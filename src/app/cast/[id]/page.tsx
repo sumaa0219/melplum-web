@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { castMembers, getIconImage } from "@/data/cast";
+import { castVideos } from "@/data/castVideos";
+import XPostEmbed from "@/components/XPostEmbed";
 import type { Metadata } from "next";
 
 export function generateStaticParams() {
@@ -28,6 +30,7 @@ export default async function CastMemberPage({
   const memberFound = castMembers.find((m) => m.id === Number(id));
   if (!memberFound) notFound();
   const member = memberFound!;
+  const videos = castVideos[member.id] ?? [];
 
   const genColor = ({ 1: "#FF99B8", 2: "#9B59B6", 3: "#5DADE2" } as Record<number, string>)[member.generation];
   const genBg = ({
@@ -176,6 +179,29 @@ export default async function CastMemberPage({
             </div>
           </div>
         </div>
+
+        {videos.length > 0 && (
+          <section className="cafe-card mt-8 p-5 md:p-8">
+            <h2
+              className="text-base font-bold mb-5 flex items-center gap-2"
+              style={{ color: genColor }}
+            >
+              🎬 紹介動画
+            </h2>
+            <div className="flex flex-col gap-8">
+              {videos.map((v) => (
+                <div key={v.url}>
+                  {v.title && (
+                    <p className="text-sm font-bold text-choco-dark text-center mb-3">
+                      {v.title}
+                    </p>
+                  )}
+                  <XPostEmbed url={v.url} />
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {(prev || next) && (
           <div className="flex justify-between mt-8 gap-4">
