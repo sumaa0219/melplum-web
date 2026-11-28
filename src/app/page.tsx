@@ -190,7 +190,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          {/* Asymmetric photo grid — replace MediaFrame src prop with image paths when ready */}
+          {/* Asymmetric photo grid（写真は public/assets/gallery/） */}
           <div
             className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6"
             style={{ gridTemplateRows: "200px 200px" }}
@@ -199,6 +199,8 @@ export default function HomePage() {
               <MediaFrame
                 type="photo"
                 aspectRatio="1/1"
+                src="/assets/gallery/cast-at-counter.jpg"
+                alt="カウンター前のキャストたち"
                 label="カフェ営業の様子"
                 badge="☕ カフェ"
                 className="h-full [&>div]:h-full"
@@ -207,24 +209,32 @@ export default function HomePage() {
             <MediaFrame
               type="photo"
               aspectRatio="4/3"
+              src="/assets/gallery/2026-09-22_half-anniversary.jpg"
+              alt="ハーフアニバーサリーの集合写真"
               label="集合写真"
               badge="📸 みんな"
             />
             <MediaFrame
               type="photo"
               aspectRatio="4/3"
-              label="アバター集合"
-              badge="✨ アバター"
-            />
-            <MediaFrame
-              type="video"
-              aspectRatio="4/3"
-              label="ダイジェスト映像"
-              badge="🎬 動画"
+              src="/assets/gallery/2026-06-02_2nd-gen-debut.jpg"
+              alt="2期生デビュー回の集合写真"
+              label="2期生デビュー回"
+              badge="🌸 イベント"
             />
             <MediaFrame
               type="photo"
               aspectRatio="4/3"
+              src="/assets/gallery/2026-10-31_halloween.jpg"
+              alt="ハロウィン営業の集合写真"
+              label="ハロウィン営業"
+              badge="🎃 イベント"
+            />
+            <MediaFrame
+              type="photo"
+              aspectRatio="4/3"
+              src="/assets/gallery/2026-09-29_bar.jpg"
+              alt="Bar営業の集合写真"
               label="Bar営業の様子"
               badge="🍸 Bar"
             />

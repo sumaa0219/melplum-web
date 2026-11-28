@@ -7,3 +7,7 @@ out
 assetsfolder
 # ローカル用の環境変数（SITE_PASSWORD など）
 .env*.local
+
+# ギャラリー選定用のコンタクトシート（README だけ残す）
+tools/gallery-review/*.jpg
+tools/gallery-review/index.txt

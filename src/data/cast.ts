@@ -345,6 +345,20 @@ export const castMembers: CastMember[] = [
     message: "楽しく元気をモットーに！かわいいプラムちゃんをお届けしますっ！ぜひお越しくださいね！",
     image:   "/assets/casts/42_kochujan_oc.jpg",
   },
+  {
+    id: 38, name: "あいうえおにぎり", twitter: "@aiueonigiri_VRC",
+    generation: 3, color: "#D8B4F8",
+    likes:   "お歌をうたうこと、チルワでだらだら、ゲーム",
+    message: "キャスト初めてですが皆様がまた来たいと思えるように頑張ります！会えるのを楽しみにお待ちしております！",
+    image:   "/assets/casts/43_aiueonigiri_vrc.jpg",
+  },
+  {
+    id: 39, name: "りくだよ", twitter: "@Riku0922dayo",
+    generation: 3, color: "#FFD4B3",
+    likes:   "おしゃべり、ゲーム！みんなとゲームすることが大好きです！",
+    message: "りくだよです！みなさんが楽しめるように頑張ります！ぜひ遊びに来てね～！",
+    image:   "/assets/casts/44_riku0922dayo.jpg",
+  },
 ];
 
 

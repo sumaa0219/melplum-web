@@ -1,10 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import MediaFrame from "@/components/MediaFrame";
+import {
+  galleryCategories,
+  galleryPhotos,
+  type GalleryCategory,
+  type GalleryPhoto,
+} from "@/data/gallery";
 
-type Tab = "all" | "photo" | "video" | "cheki";
+type Tab = "all" | GalleryCategory;
 
 const officialArt = [
   {
@@ -14,49 +19,117 @@ const officialArt = [
   },
 ];
 
-// Photo placeholders — replace with real src/alt when images are available
-const photos: { label: string; badge?: string }[] = [
-  { label: "カフェ営業の様子", badge: "☕ カフェ" },
-  { label: "アバター集合写真", badge: "✨ アバター" },
-  { label: "キャスト紹介", badge: "🌸 キャスト" },
-  { label: "Bar営業の様子", badge: "🍸 Bar" },
-  { label: "集合写真", badge: "📸 みんな" },
-  { label: "カフェワールド全景", badge: "🏠 ワールド" },
-  { label: "ローテーション中", badge: "💬 トーク" },
-  { label: "アフターワールド", badge: "🎉 アフター" },
-];
-
-// Video placeholders
-const videos: { label: string; badge?: string }[] = [
-  { label: "めるぷらむ ダイジェスト", badge: "🎬 メイン" },
-  { label: "カフェ営業ハイライト Vol.1", badge: "☕" },
-  { label: "Bar営業ハイライト", badge: "🍸" },
-  { label: "集合写真タイム", badge: "📸" },
-  { label: "キャスト紹介映像", badge: "✨" },
-  { label: "イベント告知CM", badge: "📢" },
-];
-
-// Polaroid/Cheki placeholders
-const cheki: { label: string }[] = [
-  { label: "ないちぃ with ゲスト" },
-  { label: "澄々すぅ with ゲスト" },
-  { label: "ぷらむ with ゲスト" },
-  { label: "コメット with ゲスト" },
-  { label: "きりゆめ with ゲスト" },
-  { label: "ニャンツァー with ゲスト" },
-  { label: "水城こいも with ゲスト" },
-  { label: "結咲甘音 with ゲスト" },
-];
-
 const tabs: { id: Tab; label: string; icon: string }[] = [
   { id: "all", label: "すべて", icon: "🌸" },
-  { id: "photo", label: "写真", icon: "📷" },
-  { id: "video", label: "動画", icon: "🎬" },
-  { id: "cheki", label: "チェキ", icon: "📸" },
+  ...galleryCategories.filter((c) => galleryPhotos.some((p) => p.category === c.id)),
 ];
+
+function Lightbox({
+  photos,
+  index,
+  onClose,
+  onMove,
+}: {
+  photos: GalleryPhoto[];
+  index: number;
+  onClose: () => void;
+  onMove: (delta: number) => void;
+}) {
+  const photo = photos[index];
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowRight") onMove(1);
+      if (e.key === "ArrowLeft") onMove(-1);
+    };
+    window.addEventListener("keydown", onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [onClose, onMove]);
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={photo.caption}
+    >
+      <button
+        type="button"
+        aria-label="閉じる"
+        className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 text-choco-dark text-xl font-bold"
+        onClick={onClose}
+      >
+        ×
+      </button>
+      {photos.length > 1 && (
+        <>
+          <button
+            type="button"
+            aria-label="前の写真"
+            className="absolute left-2 md:left-6 w-10 h-10 rounded-full bg-white/90 text-choco-dark text-xl font-bold"
+            onClick={(e) => {
+              e.stopPropagation();
+              onMove(-1);
+            }}
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            aria-label="次の写真"
+            className="absolute right-2 md:right-6 w-10 h-10 rounded-full bg-white/90 text-choco-dark text-xl font-bold"
+            onClick={(e) => {
+              e.stopPropagation();
+              onMove(1);
+            }}
+          >
+            ›
+          </button>
+        </>
+      )}
+      <figure className="max-w-5xl w-full" onClick={(e) => e.stopPropagation()}>
+        <Image
+          src={photo.src}
+          alt={photo.caption}
+          width={photo.width}
+          height={photo.height}
+          className="mx-auto max-h-[80vh] w-auto h-auto rounded-2xl shadow-xl"
+        />
+        <figcaption className="text-center text-white text-sm font-bold mt-3">
+          {photo.caption}
+          <span className="ml-2 opacity-60">
+            {index + 1} / {photos.length}
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  );
+}
 
 export default function GalleryClient() {
   const [activeTab, setActiveTab] = useState<Tab>("all");
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  const photos =
+    activeTab === "all"
+      ? galleryPhotos
+      : galleryPhotos.filter((p) => p.category === activeTab);
+
+  const close = useCallback(() => setOpenIndex(null), []);
+  const move = useCallback(
+    (delta: number) =>
+      setOpenIndex((i) =>
+        i === null ? i : (i + delta + photos.length) % photos.length,
+      ),
+    [photos.length],
+  );
 
   return (
     <div className="py-12 px-4">
@@ -103,12 +176,23 @@ export default function GalleryClient() {
           </div>
         </div>
 
+        {/* ── Photos ── */}
+        <h2 className="text-base font-bold text-choco-dark mb-5 flex items-center gap-2">
+          <span className="w-7 h-7 rounded-full bg-pink-sweet/40 flex items-center justify-center text-sm">
+            📷
+          </span>
+          イベントの様子
+        </h2>
+
         {/* ── Tab Navigation ── */}
         <div className="flex flex-wrap justify-center gap-2 mb-8">
           {tabs.map(({ id, label, icon }) => (
             <button
               key={id}
-              onClick={() => setActiveTab(id)}
+              onClick={() => {
+                setActiveTab(id);
+                setOpenIndex(null);
+              }}
               className={`flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-bold transition-all ${
                 activeTab === id
                   ? "bg-gradient-to-r from-pink-hot to-lavender-soft text-white shadow-md"
@@ -120,147 +204,31 @@ export default function GalleryClient() {
           ))}
         </div>
 
-        {/* ── All Tab ── */}
-        {activeTab === "all" && (
-          <div className="space-y-10">
-            {/* Featured + grid */}
-            <div>
-              <h3 className="text-sm font-bold text-choco-medium mb-4 flex items-center gap-2">
-                <span>📷</span> 写真
-              </h3>
-              <div
-                className="grid grid-cols-2 md:grid-cols-4 gap-3"
-                style={{ gridAutoRows: "180px" }}
-              >
-                <div className="col-span-2 row-span-2">
-                  <MediaFrame
-                    type="photo"
-                    aspectRatio="1/1"
-                    label={photos[0].label}
-                    badge={photos[0].badge}
-                    className="h-full [&>div]:h-full"
-                  />
-                </div>
-                {photos.slice(1, 5).map((p) => (
-                  <MediaFrame
-                    key={p.label}
-                    type="photo"
-                    aspectRatio="4/3"
-                    label={p.label}
-                    badge={p.badge}
-                  />
-                ))}
+        {/* ── Photo grid（縦長・横長が混在するので段組みで並べる） ── */}
+        <div className="columns-2 md:columns-3 gap-4">
+          {photos.map((p, i) => (
+            <button
+              key={p.src}
+              type="button"
+              onClick={() => setOpenIndex(i)}
+              className="cafe-card p-0 overflow-hidden group mb-4 w-full block break-inside-avoid text-left"
+            >
+              <div className="overflow-hidden">
+                <Image
+                  src={p.src}
+                  alt={p.caption}
+                  width={p.width}
+                  height={p.height}
+                  loading="lazy"
+                  className="w-full h-auto group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
-            </div>
-
-            <div>
-              <h3 className="text-sm font-bold text-choco-medium mb-4 flex items-center gap-2">
-                <span>🎬</span> 動画
-              </h3>
-              <div className="grid md:grid-cols-3 gap-4">
-                <div className="md:col-span-2">
-                  <MediaFrame
-                    type="video"
-                    aspectRatio="16/9"
-                    label={videos[0].label}
-                    badge={videos[0].badge}
-                  />
-                </div>
-                <div className="flex flex-col gap-4">
-                  <MediaFrame
-                    type="video"
-                    aspectRatio="16/9"
-                    label={videos[1].label}
-                    badge={videos[1].badge}
-                  />
-                  <MediaFrame
-                    type="video"
-                    aspectRatio="16/9"
-                    label={videos[2].label}
-                    badge={videos[2].badge}
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="text-sm font-bold text-choco-medium mb-4 flex items-center gap-2">
-                <span>📸</span> チェキ
-              </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
-                {cheki.slice(0, 4).map((c, i) => (
-                  <div
-                    key={c.label}
-                    style={{
-                      transform: `rotate(${i % 2 === 0 ? "-1.5deg" : "1.5deg"})`,
-                    }}
-                  >
-                    <MediaFrame
-                      type="polaroid"
-                      aspectRatio="3/4"
-                      caption={c.label}
-                    />
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* ── Photo Tab ── */}
-        {activeTab === "photo" && (
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-            {photos.map((p, i) => (
-              <MediaFrame
-                key={p.label}
-                type="photo"
-                aspectRatio={i === 0 ? "1/1" : "4/3"}
-                label={p.label}
-                badge={p.badge}
-              />
-            ))}
-          </div>
-        )}
-
-        {/* ── Video Tab ── */}
-        {activeTab === "video" && (
-          <div className="grid md:grid-cols-2 gap-5">
-            {videos.map((v) => (
-              <MediaFrame
-                key={v.label}
-                type="video"
-                aspectRatio="16/9"
-                label={v.label}
-                badge={v.badge}
-              />
-            ))}
-          </div>
-        )}
-
-        {/* ── Cheki Tab ── */}
-        {activeTab === "cheki" && (
-          <div>
-            <p className="text-center text-sm text-choco-medium mb-8">
-              各ローテーション後に撮影した思い出のチェキ風ショット 🎀
-            </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8">
-              {cheki.map((c, i) => (
-                <div
-                  key={c.label}
-                  style={{
-                    transform: `rotate(${i % 4 === 0 ? "-2deg" : i % 4 === 1 ? "1.5deg" : i % 4 === 2 ? "-1deg" : "2deg"})`,
-                  }}
-                >
-                  <MediaFrame
-                    type="polaroid"
-                    aspectRatio="3/4"
-                    caption={c.label}
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+              <p className="text-xs text-choco-medium font-bold px-3 py-2">
+                {p.caption}
+              </p>
+            </button>
+          ))}
+        </div>
 
         {/* ── CTA ── */}
         <div
@@ -284,6 +252,10 @@ export default function GalleryClient() {
           </a>
         </div>
       </div>
+
+      {openIndex !== null && photos[openIndex] && (
+        <Lightbox photos={photos} index={openIndex} onClose={close} onMove={move} />
+      )}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedBy": "merge from submissions 2026-11-28",
+  "generatedBy": "merge from submissions 2026-11-28 (2)",
   "members": [
     {
       "id": 2,
@@ -188,6 +188,69 @@
       "submittedAt": "2026-11-27 21:58:07",
       "submissionId": "S20261127215807-8-v1",
       "status": "submitted"
+    },
+    {
+      "id": 3,
+      "name": "おさゆ",
+      "twitter": "@osayu57w",
+      "generation": 1,
+      "color": "#FFB3CC",
+      "likes": "おでかけ、あまいおかし、おひるね！",
+      "message": "たくさんかわいいをお届け！ご主人様達とたのしく過ごしたいな〜！",
+      "image": "/assets/casts/19_osayu.jpg",
+      "files": {
+        "main": "public/assets/casts/19_osayu.jpg",
+        "cropped": "public/assets/casts/cropped/19_osayu.jpg",
+        "icon": "public/assets/casts/icon/19_osayu.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "common",
+          "rect": {
+            "x": 181,
+            "y": 409,
+            "w": 6002,
+            "h": 3376
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 2206,
+            "y": 484,
+            "w": 2198,
+            "h": 2748
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 174,
+            "y": 919,
+            "w": 1037,
+            "h": 1037
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-28 12:25:18",
+      "submissionId": "S20261128122518-3-v2",
+      "status": "submitted",
+      "role": "運営"
     },
     {
       "id": 20,
@@ -683,6 +746,130 @@
       },
       "submittedAt": "2026-11-27 14:34:57",
       "submissionId": "S20261127143457-37-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 38,
+      "name": "あいうえおにぎり",
+      "twitter": "@aiueonigiri_VRC",
+      "generation": 3,
+      "color": "#D8B4F8",
+      "likes": "お歌をうたうこと、チルワでだらだら、ゲーム",
+      "message": "キャスト初めてですが皆様がまた来たいと思えるように頑張ります！会えるのを楽しみにお待ちしております！",
+      "image": "/assets/casts/43_aiueonigiri_vrc.jpg",
+      "files": {
+        "main": "public/assets/casts/43_aiueonigiri_vrc.jpg",
+        "cropped": "public/assets/casts/cropped/43_aiueonigiri_vrc.jpg",
+        "icon": "public/assets/casts/icon/43_aiueonigiri_vrc.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 342,
+            "y": 46,
+            "w": 1818,
+            "h": 1023
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 2160,
+            "h": 2700
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 71,
+            "y": 0,
+            "w": 1648,
+            "h": 1648
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-28 14:58:57",
+      "submissionId": "S20261128145857-38-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 39,
+      "name": "りくだよ",
+      "twitter": "@Riku0922dayo",
+      "generation": 3,
+      "color": "#FFD4B3",
+      "likes": "おしゃべり、ゲーム！みんなとゲームすることが大好きです！",
+      "message": "りくだよです！みなさんが楽しめるように頑張ります！ぜひ遊びに来てね～！",
+      "image": "/assets/casts/44_riku0922dayo.jpg",
+      "files": {
+        "main": "public/assets/casts/44_riku0922dayo.jpg",
+        "cropped": "public/assets/casts/cropped/44_riku0922dayo.jpg",
+        "icon": "public/assets/casts/icon/44_riku0922dayo.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 403,
+            "w": 2160,
+            "h": 1215
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 696,
+            "w": 2160,
+            "h": 2700
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 715,
+            "y": 0,
+            "w": 2160,
+            "h": 2160
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-28 15:00:07",
+      "submissionId": "S20261128150007-39-v1",
       "status": "submitted"
     }
   ]
