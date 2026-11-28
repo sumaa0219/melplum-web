@@ -5,3 +5,5 @@ out
 *.log
 *.env
 assetsfolder
+# ローカル用の環境変数（SITE_PASSWORD など）
+.env*.local
