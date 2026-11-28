@@ -161,9 +161,9 @@ export const castMembers: CastMember[] = [
   {
     id: 15, name: "zaki8854",        twitter: "@VRCqkde",
     generation: 1, color: "#B8E4FF",
-    likes:   "ゲーム・VRChat",
-    message: "動画で紹介させていただきました！ぜひ見てください🎬",
-    image:   undefined,
+    likes:   "ゲーム(FPS・サバイバルクラフト)・VRChat(フレンドとの会話・ごろごろ)",
+    message: "ざきです！！！楽しんでもらうために一生懸命接客するので、遊びに来てください！！！",
+    image:   "/assets/casts/36_zaki8854.jpg",
   },
   {
     id: 16, name: "こいも",          twitter: "@koimo_VRC",
@@ -276,9 +276,9 @@ export const castMembers: CastMember[] = [
   {
     id: 29, name: "ougre",           twitter: "@Ougre_VRC",
     generation: 2, color: "#B8FFD4",
-    likes:   "VRChat・ゲーム",
-    message: "動画で紹介させていただきました！ぜひ見てください🎬",
-    image:   undefined,
+    likes:   "ゲーム(SF6、OWなどなど…)",
+    message: "公式xに動画があるらしいのですが見なくて大丈夫です",
+    image:   "/assets/casts/37_ougre.jpg",
   },
   {
     id: 30, name: "gvnya",           twitter: "@gunyairo",
@@ -358,6 +358,13 @@ export const castMembers: CastMember[] = [
     likes:   "おしゃべり、ゲーム！みんなとゲームすることが大好きです！",
     message: "りくだよです！みなさんが楽しめるように頑張ります！ぜひ遊びに来てね～！",
     image:   "/assets/casts/44_riku0922dayo.jpg",
+  },
+  {
+    id: 40, name: "_たにし_", twitter: "@tani4vrc",
+    generation: 3, color: "#B8E4FF",
+    likes:   "お酒、仮面ライダー",
+    message: "皆さんと楽しい時間を過ごせるように頑張ります！",
+    image:   "/assets/casts/45_tani4vrc.jpg",
   },
 ];
 
