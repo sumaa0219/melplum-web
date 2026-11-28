@@ -21,7 +21,7 @@ export type CastMember = {
   name: string;
   twitter: string;
   role?: string;
-  generation: 1 | 2;
+  generation: 1 | 2 | 3;
   likes: string;
   message: string;
   /** 元画像パス (public/ からの相対) */
@@ -96,8 +96,8 @@ export const castMembers: CastMember[] = [
   {
     id: 7,  name: "きりゆめ",        twitter: "@kiriyume_VRC",
     generation: 1, color: "#FFB3CC",
-    likes:   "FPS、サンドボックス等…",
-    message: "初めてのキャストで緊張していますが、会いに来てくれると嬉しいです！",
+    likes:   "お写真撮ったり,ワールド巡りが好きです！！OWやLol,サンドボックス系のゲームも好きです！！",
+    message: "初めてのキャストで緊張していますが、会いに来てくれると嬉しいです！\n甘々な接客する自分が見れるのはここだけ.......かも........？？？",
     image:   "/assets/casts/04_kiriyume.jpg",
   },
   {
@@ -228,7 +228,7 @@ export const castMembers: CastMember[] = [
     id: 23, name: "ばななけーきぃ",  twitter: "@bananacakeee877",
     generation: 2, color: "#FFD4B3",
     likes:   "ゲームとスイーツ！！",
-    message: "スウィートラブリーなばななけーきぃだぞっ！みんなとたくさんおしゃべりして楽しい時間を！",
+    message: "南の島からふにゃっと参上！みんなのハートにばななをお届け〜！スウィートラブリーなイエローエンジェル！ばななけーきぃだぞっ！キラーン！",
     image:   "/assets/casts/25_bananacake.jpg",
   },
   {
@@ -307,6 +307,43 @@ export const castMembers: CastMember[] = [
     likes:   "睡眠、写真",
     message: "みなさんと楽しい時間を過ごせるようにがんばります！",
     image:   "/assets/casts/35_nankotsuu.jpg",
+  },
+
+  /* ── 3期生 ────────────────────────────────────────── */
+  {
+    id: 33, name: "Kikimora_Wolf", twitter: "@kikimora_1128",
+    generation: 3, color: "#FFD4B3",
+    likes:   "お写真！飲酒！おしゃべり！",
+    message: "ききもらです！気軽にもらちゃんって呼んでね！\n楽しめるように精一杯頑張るので遊びに来てください！",
+    image:   "/assets/casts/38_kikimora_1128.jpg",
+  },
+  {
+    id: 34, name: "るーい。", twitter: "@oisii_loei",
+    generation: 3, color: "#B8E4FF",
+    likes:   "おいしいものに目がない!!紅茶が好き!",
+    message: "楽しんでもらえるようにがんばりますっ\nおすすめは、たのしいおはなしです!!おかわり自由です!!\n待ってます〜☕",
+    image:   "/assets/casts/39_oisii_loei.jpg",
+  },
+  {
+    id: 35, name: "ニンニクペンギン", twitter: "@pengin4719",
+    generation: 3, color: "#B8FFD4",
+    likes:   "ゲーム(苦しければなお良し)、ネットミーム",
+    message: "皆さんと一緒に楽しいひと時を過ごしたいです！！ぜひ一緒にはしゃぎましょう！！",
+    image:   "/assets/casts/40_pengin4719.jpg",
+  },
+  {
+    id: 36, name: "omusubikororin", twitter: "@kororin_0707",
+    generation: 3, color: "#FFE4B3",
+    likes:   "お話と食べることー！！",
+    message: "お腹も心もいっぱいになるような、素敵な時間を一緒に過ごしましょう！",
+    image:   "/assets/casts/41_kororin_0707.jpg",
+  },
+  {
+    id: 37, name: "湖中じゃん", twitter: "@kochujan_oc",
+    generation: 3, color: "#FFB3CC",
+    likes:   "ダンスとお酒",
+    message: "楽しく元気をモットーに！かわいいプラムちゃんをお届けしますっ！ぜひお越しくださいね！",
+    image:   "/assets/casts/42_kochujan_oc.jpg",
   },
 ];
 

@@ -2,6 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import { castMembers, getCroppedImage, type CastMember } from "@/data/cast";
 
+/** 期生ごとのテーマカラー（バッジ・見出し） */
+const GEN_COLOR: Record<number, string> = { 1: "#FF99B8", 2: "#9B59B6", 3: "#5DADE2" };
+
 function CastCard({ member }: { member: CastMember }) {
   const portrait = getCroppedImage(member);
   return (
@@ -38,7 +41,7 @@ function CastCard({ member }: { member: CastMember }) {
           <span
             className="absolute top-2 left-2 text-[9px] font-bold px-2 py-0.5 rounded-full text-white shadow-sm"
             style={{
-              background: member.generation === 1 ? "#FF99B8CC" : "#9B59B6CC",
+              background: `${GEN_COLOR[member.generation]}CC`,
             }}
           >
             {member.role}
@@ -59,9 +62,10 @@ function CastCard({ member }: { member: CastMember }) {
   );
 }
 
-function GenerationSection({ gen, label }: { gen: 1 | 2; label: string }) {
+function GenerationSection({ gen, label }: { gen: number; label: string }) {
   const members = castMembers.filter((m) => m.generation === gen);
-  const color = gen === 1 ? "#FF99B8" : "#9B59B6";
+  if (members.length === 0) return null;
+  const color = GEN_COLOR[gen];
 
   return (
     <section className="mb-16">
@@ -124,6 +128,7 @@ export default function CastPage() {
 
         <GenerationSection gen={1} label="1期生" />
         <GenerationSection gen={2} label="2期生" />
+        <GenerationSection gen={3} label="3期生" />
       </div>
     </div>
   );

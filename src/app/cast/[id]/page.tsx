@@ -29,11 +29,12 @@ export default async function CastMemberPage({
   if (!memberFound) notFound();
   const member = memberFound!;
 
-  const genColor = member.generation === 1 ? "#FF99B8" : "#9B59B6";
-  const genBg =
-    member.generation === 1
-      ? "linear-gradient(135deg, #FFF0F5, #FFE4EF)"
-      : "linear-gradient(135deg, #F5F0FF, #EDE0FF)";
+  const genColor = ({ 1: "#FF99B8", 2: "#9B59B6", 3: "#5DADE2" } as Record<number, string>)[member.generation];
+  const genBg = ({
+    1: "linear-gradient(135deg, #FFF0F5, #FFE4EF)",
+    2: "linear-gradient(135deg, #F5F0FF, #EDE0FF)",
+    3: "linear-gradient(135deg, #F0F8FF, #E0F0FF)",
+  } as Record<number, string>)[member.generation];
 
   const prev = castMembers.find((m) => m.id === member.id - 1);
   const next = castMembers.find((m) => m.id === member.id + 1);
@@ -140,7 +141,7 @@ export default async function CastMemberPage({
               >
                 &ldquo;
               </span>
-              <p className="text-choco-dark font-bold leading-relaxed text-sm md:text-base pl-2">
+              <p className="text-choco-dark font-bold leading-relaxed text-sm md:text-base pl-2 whitespace-pre-line">
                 {member.message}
               </p>
               <span

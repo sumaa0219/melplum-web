@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "generatedBy": "merge from submissions 2026-11-28",
+  "members": [
+    {
+      "id": 2,
+      "name": "澄々すぅ",
+      "twitter": "@Su_Sumizumi",
+      "generation": 1,
+      "color": "#D8B4F8",
+      "likes": "FPS",
+      "message": "キャストもスタッフも全員が楽しめるイベントにしていきます！",
+      "image": "/assets/casts/02_sumizumusuu.jpg",
+      "files": {
+        "main": "public/assets/casts/02_sumizumusuu.jpg",
+        "cropped": "public/assets/casts/cropped/02_sumizumusuu.jpg",
+        "icon": "public/assets/casts/icon/02_sumizumusuu.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 492,
+            "y": 617,
+            "w": 5530,
+            "h": 3111
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 1554,
+            "y": 402,
+            "w": 1131,
+            "h": 1414
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 1655,
+            "y": 755,
+            "w": 704,
+            "h": 704
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-19 19:24:38",
+      "submissionId": "S20261119192438-2-v1",
+      "status": "submitted",
+      "role": "副主催"
+    },
+    {
+      "id": 7,
+      "name": "きりゆめ",
+      "twitter": "@kiriyume_VRC",
+      "generation": 1,
+      "color": "#FFB3CC",
+      "likes": "お写真撮ったり,ワールド巡りが好きです！！OWやLol,サンドボックス系のゲームも好きです！！",
+      "message": "初めてのキャストで緊張していますが、会いに来てくれると嬉しいです！\n甘々な接客する自分が見れるのはここだけ.......かも........？？？",
+      "image": "/assets/casts/04_kiriyume.jpg",
+      "files": {
+        "main": "public/assets/casts/04_kiriyume.jpg",
+        "cropped": "public/assets/casts/cropped/04_kiriyume.jpg",
+        "icon": "public/assets/casts/icon/04_kiriyume.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 7680,
+            "h": 4320
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 65,
+            "w": 4320,
+            "h": 5400
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 4320,
+            "h": 4320
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-26 20:44:29",
+      "submissionId": "S20261126204429-7-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 8,
+      "name": "夜叉白雪",
+      "twitter": "@yasyasira0506",
+      "generation": 1,
+      "color": "#B8E4FF",
+      "likes": "写真撮影、ワールド巡り",
+      "message": "一緒に楽しいひとときを過ごしましょう❄️✨",
+      "image": "/assets/casts/05_yasyasira.jpg",
+      "files": {
+        "main": "public/assets/casts/05_yasyasira.jpg",
+        "cropped": "public/assets/casts/cropped/05_yasyasira.jpg",
+        "icon": "public/assets/casts/icon/05_yasyasira.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 465,
+            "w": 2160,
+            "h": 1215
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 148,
+            "w": 2160,
+            "h": 2700
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 138,
+            "y": 230,
+            "w": 1555,
+            "h": 1555
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-27 21:58:07",
+      "submissionId": "S20261127215807-8-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 20,
+      "name": "真野まのこ",
+      "twitter": "@VRC_manoko",
+      "generation": 2,
+      "color": "#FFB3CC",
+      "likes": "写真撮影・チルワでおしゃべり・ホラワ",
+      "message": "初キャストですが、来てくれたみんなが楽しんでもらえるよう精一杯頑張ります！！",
+      "image": "/assets/casts/22_manoko.jpg",
+      "files": {
+        "main": "public/assets/casts/22_manoko.jpg",
+        "cropped": "public/assets/casts/cropped/22_manoko.jpg",
+        "icon": "public/assets/casts/icon/22_manoko.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 538,
+            "y": 303,
+            "w": 2765,
+            "h": 1555
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 334,
+            "y": 291,
+            "w": 1782,
+            "h": 2228
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 303,
+            "y": 308,
+            "w": 1555,
+            "h": 1555
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-24 03:10:45",
+      "submissionId": "S20261124031045-20-v2",
+      "status": "submitted"
+    },
+    {
+      "id": 23,
+      "name": "ばななけーきぃ",
+      "twitter": "@bananacakeee877",
+      "generation": 2,
+      "color": "#FFD4B3",
+      "likes": "ゲームとスイーツ！！",
+      "message": "南の島からふにゃっと参上！みんなのハートにばななをお届け〜！スウィートラブリーなイエローエンジェル！ばななけーきぃだぞっ！キラーン！",
+      "image": "/assets/casts/25_bananacake.jpg",
+      "files": {
+        "main": "public/assets/casts/25_bananacake.jpg",
+        "cropped": "public/assets/casts/cropped/25_bananacake.jpg",
+        "icon": "public/assets/casts/icon/25_bananacake.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1920,
+            "h": 1080
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 277,
+            "w": 2160,
+            "h": 2700
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 81,
+            "y": 42,
+            "w": 369,
+            "h": 369
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-25 00:54:00",
+      "submissionId": "S20261125005400-23-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 25,
+      "name": "しじみ1374",
+      "twitter": "@sijimi1374",
+      "generation": 2,
+      "color": "#FFB3CC",
+      "likes": "おはなし！改変！カフェ/温泉ワールド巡り！写真！",
+      "message": "おはなし大好き！動くの大好き！元気いっぱいおもてなしします！",
+      "image": "/assets/casts/27_shijimi.jpg",
+      "files": {
+        "main": "public/assets/casts/27_shijimi.jpg",
+        "cropped": "public/assets/casts/cropped/27_shijimi.jpg",
+        "icon": "public/assets/casts/icon/27_shijimi.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 2560,
+            "h": 1440
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 230,
+            "y": 213,
+            "w": 1068,
+            "h": 1335
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 190,
+            "y": 109,
+            "w": 989,
+            "h": 989
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-27 00:34:26",
+      "submissionId": "S20261127003426-25-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 33,
+      "name": "Kikimora_Wolf",
+      "twitter": "@kikimora_1128",
+      "generation": 3,
+      "color": "#FFD4B3",
+      "likes": "お写真！飲酒！おしゃべり！",
+      "message": "ききもらです！気軽にもらちゃんって呼んでね！\n楽しめるように精一杯頑張るので遊びに来てください！",
+      "image": "/assets/casts/38_kikimora_1128.jpg",
+      "files": {
+        "main": "public/assets/casts/38_kikimora_1128.jpg",
+        "cropped": "public/assets/casts/cropped/38_kikimora_1128.jpg",
+        "icon": "public/assets/casts/icon/38_kikimora_1128.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "common",
+          "rect": {
+            "x": 973,
+            "y": 526,
+            "w": 3347,
+            "h": 1883
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 982,
+            "y": 0,
+            "w": 3073,
+            "h": 3841
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 1806,
+            "y": 188,
+            "w": 2096,
+            "h": 2096
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-20 08:46:18",
+      "submissionId": "S20261120084618-33-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 34,
+      "name": "るーい。",
+      "twitter": "@oisii_loei",
+      "generation": 3,
+      "color": "#B8E4FF",
+      "likes": "おいしいものに目がない!!紅茶が好き!",
+      "message": "楽しんでもらえるようにがんばりますっ\nおすすめは、たのしいおはなしです!!おかわり自由です!!\n待ってます〜☕",
+      "image": "/assets/casts/39_oisii_loei.jpg",
+      "files": {
+        "main": "public/assets/casts/39_oisii_loei.jpg",
+        "cropped": "public/assets/casts/cropped/39_oisii_loei.jpg",
+        "icon": "public/assets/casts/icon/39_oisii_loei.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "common",
+          "rect": {
+            "x": 311,
+            "y": 0,
+            "w": 3397,
+            "h": 1911
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 1134,
+            "y": 0,
+            "w": 1593,
+            "h": 1991
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 1145,
+            "y": 0,
+            "w": 1693,
+            "h": 1693
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-24 00:37:50",
+      "submissionId": "S20261124003750-34-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 35,
+      "name": "ニンニクペンギン",
+      "twitter": "@pengin4719",
+      "generation": 3,
+      "color": "#B8FFD4",
+      "likes": "ゲーム(苦しければなお良し)、ネットミーム",
+      "message": "皆さんと一緒に楽しいひと時を過ごしたいです！！ぜひ一緒にはしゃぎましょう！！",
+      "image": "/assets/casts/40_pengin4719.jpg",
+      "files": {
+        "main": "public/assets/casts/40_pengin4719.jpg",
+        "cropped": "public/assets/casts/cropped/40_pengin4719.jpg",
+        "icon": "public/assets/casts/icon/40_pengin4719.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 263,
+            "y": 105,
+            "w": 1444,
+            "h": 812
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "custom",
+          "rect": {
+            "x": 28,
+            "y": 270,
+            "w": 1027,
+            "h": 1284
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 0,
+            "y": 790,
+            "w": 1080,
+            "h": 1080
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-27 00:54:12",
+      "submissionId": "S20261127005412-35-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 36,
+      "name": "omusubikororin",
+      "twitter": "@kororin_0707",
+      "generation": 3,
+      "color": "#FFE4B3",
+      "likes": "お話と食べることー！！",
+      "message": "お腹も心もいっぱいになるような、素敵な時間を一緒に過ごしましょう！",
+      "image": "/assets/casts/41_kororin_0707.jpg",
+      "files": {
+        "main": "public/assets/casts/41_kororin_0707.jpg",
+        "cropped": "public/assets/casts/cropped/41_kororin_0707.jpg",
+        "icon": "public/assets/casts/icon/41_kororin_0707.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "common",
+          "rect": {
+            "x": 694,
+            "y": 668,
+            "w": 1200,
+            "h": 675
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 144,
+            "w": 2160,
+            "h": 2700
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 942,
+            "y": 410,
+            "w": 1106,
+            "h": 1106
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-27 00:55:27",
+      "submissionId": "S20261127005527-36-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 37,
+      "name": "湖中じゃん",
+      "twitter": "@kochujan_oc",
+      "generation": 3,
+      "color": "#FFB3CC",
+      "likes": "ダンスとお酒",
+      "message": "楽しく元気をモットーに！かわいいプラムちゃんをお届けしますっ！ぜひお越しくださいね！",
+      "image": "/assets/casts/42_kochujan_oc.jpg",
+      "files": {
+        "main": "public/assets/casts/42_kochujan_oc.jpg",
+        "cropped": "public/assets/casts/cropped/42_kochujan_oc.jpg",
+        "icon": "public/assets/casts/icon/42_kochujan_oc.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 1087,
+            "y": 545,
+            "w": 5530,
+            "h": 3111
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 567,
+            "w": 4320,
+            "h": 5400
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "common",
+          "rect": {
+            "x": 486,
+            "y": 1126,
+            "w": 3110,
+            "h": 3110
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-27 14:34:57",
+      "submissionId": "S20261127143457-37-v1",
+      "status": "submitted"
+    }
+  ]
+}
