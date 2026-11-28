@@ -52,7 +52,7 @@ export function getIconImage(member: CastMember): string | undefined {
 export const castMembers: CastMember[] = [
   /* ── 1期生 ────────────────────────────────────────── */
   {
-    id: 1,  name: "ないちぃ",        twitter: "@naitimonst",      role: "店長・主催",
+    id: 1,  name: "ないちぃ",        twitter: "@naitivrc",      role: "店長・主催",
     generation: 1, color: "#FFB3CC",
     likes:   "パチスロとカードゲームやフレンドのインスタンスでのんびりする！",
     message: "ちょっぴり天然らしい？店長に会いに来てね！ご来店お待ちしております！！",
@@ -76,7 +76,7 @@ export const castMembers: CastMember[] = [
     id: 4,  name: "すとーぶ",        twitter: "@028_A_brbr", role: "運営",
     generation: 1, color: "#FFB3CC",
     likes:   "雑談/睡眠/散歩",
-    message: "ゆるっとしてるけど、意外としゃべるタイプ……かも？",
+    message: "カラバリが豊富",
     image:   "/assets/casts/08_stove.jpg",
   },
   {
@@ -117,8 +117,8 @@ export const castMembers: CastMember[] = [
   {
     id: 10,  name: "M446‐Mashiro‐",  twitter: "@MashiroMasshir0",
     generation: 1, color: "#B8FFD4",
-    likes:   "FPS、LOL",
-    message: "一緒にイベント楽しもうね～！",
+    likes:   "いっぱいあそんでいっぱいたべること！！あとなでられるのがすき～！！いっぱいなでて～✨",
+    message: "こんばんわん～！めるぷらむのゆるふわでかわんこ🐾ましろまっしろで～す！\nみんなとお話しできるのを楽しみにしてるね～！！",
     image:   "/assets/casts/07_m446.jpg",
   },
   
@@ -152,10 +152,10 @@ export const castMembers: CastMember[] = [
     image:   "/assets/casts/13_nyantzer.jpg",
   },
   {
-    id: 14, name: "ぷらむ",          twitter: "@PlumVRC",
+    id: 14, name: "ぷらむ",          twitter: "@Plum_VRC_",
     generation: 1, color: "#D8B4F8",
-    likes:   "おしゃべり、ゲーム",
-    message: "人見知りだけどおしゃべりは好き！って方も100%楽しめるように頑張ります！",
+    likes:   "おしゃべり、ゲーム(RPG、ADV、ローグライク)",
+    message: "人見知りだけどおしゃべりは好き！って方も100%楽しめるように頑張ります！\nいっしょに楽しい時間をすごしましょうね！",
     image:   "/assets/casts/14_plum.jpg",
   },
   {
@@ -169,7 +169,7 @@ export const castMembers: CastMember[] = [
     id: 16, name: "こいも",          twitter: "@koimo_VRC",
     generation: 1, color: "#FFB3CC",
     likes:   "おしゃべり・旅",
-    message: "居心地のいい場所を提供できたらなと思います。色んな話題お待ちしております！",
+    message: "居心地のいい場所を提供できたらなと思います。色んな話題お待ちしております！会えたらレアかも...？",
     image:   "/assets/casts/16_koimo.jpg",
   },
   {
@@ -221,7 +221,7 @@ export const castMembers: CastMember[] = [
     id: 22, name: "flamchang",       twitter: "@Flam_sl",
     generation: 2, color: "#FFE4B3",
     likes:   "写真撮影とお話すること！",
-    message: "みなさんといっぱいおはなしできたらな～！精一杯がんばります！",
+    message: "みなさんといっぱいおはなしできたらな～っと思います！精一杯がんばります！",
     image:   "/assets/casts/24_flam.jpg",
   },
   {
@@ -235,7 +235,7 @@ export const castMembers: CastMember[] = [
     id: 24, name: "ましら（mashira）", twitter: "@mashira_vr",
     generation: 2, color: "#B8E4FF",
     likes:   "写真撮影・ごはん・ギャンブル",
-    message: "初めてのキャストで緊張していますが、精一杯おもてなししていきます！",
+    message: "金髪のツインテールが目印です！めるぷらむで一緒に楽しい時間を過ごしましょ～！！",
     image:   "/assets/casts/26_mashira.jpg",
   },
   {
@@ -255,7 +255,7 @@ export const castMembers: CastMember[] = [
   {
     id: 27, name: "-natume-",        twitter: "@_natume_0808",
     generation: 2, color: "#FFB3CC",
-    likes:   "お写真とお話！",
+    likes:   "お写真とお話とおさけ！！",
     message: "みんなと一緒に楽しい時間を過ごせたらいいなって思います！！",
     image:   "/assets/casts/29_natume.jpg",
   },
@@ -365,6 +365,34 @@ export const castMembers: CastMember[] = [
     likes:   "お酒、仮面ライダー",
     message: "皆さんと楽しい時間を過ごせるように頑張ります！",
     image:   "/assets/casts/45_tani4vrc.jpg",
+  },
+  {
+    id: 41, name: "はくああいす", twitter: "@Hakua_ice62",
+    generation: 3, color: "#B8FFD4",
+    likes:   "思い切りふざける！ゲーム！台本を読むこと！",
+    message: "みなさん楽しくお話しましょ～！！楽しみましょ～いぇーい！",
+    image:   "/assets/casts/46_hakua_ice62.jpg",
+  },
+  {
+    id: 42, name: "ながいぬ", twitter: "@nagai_vrc",
+    generation: 3, color: "#FFE4B3",
+    likes:   "お絵かき・のんびりすること",
+    message: "ながいぬです！みなさまに癒しをお届けするためがんばります✨",
+    image:   "/assets/casts/47_nagai_vrc.jpg",
+  },
+  {
+    id: 43, name: "流維", twitter: "@yamadaRui8",
+    generation: 3, color: "#FFB3CC",
+    likes:   "ワールド巡り、お写真、格ゲー",
+    message: "少しテンパりやすいところもありますが、\n皆さまに楽しんでいただけるよう精一杯頑張ります！",
+    image:   "/assets/casts/48_yamadarui8.jpg",
+  },
+  {
+    id: 44, name: "まるちい 29", twitter: "@maruchiii2929",
+    generation: 3, color: "#D8B4F8",
+    likes:   "改変、ヒーロー、ネットミーム、ゴンチャ",
+    message: "こんにちは！まるちいです≽^• ༝ •^≼\nちょー楽しい時間にしてみせます >⩊<.ᐟᰔ\nあなたの事、たくさん教えてくださいね！",
+    image:   "/assets/casts/49_maruchiii2929.jpg",
   },
 ];
 
