@@ -546,6 +546,19 @@
   ],
   "mtime": 1795880440
  },
+ "/assets/casts/50_lirinel_vrc.jpg": {
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   828,
+   1080,
+   1200
+  ],
+  "mtime": 1795911034
+ },
  "/assets/casts/cropped/01_naitii.jpg": {
   "widths": [
    96,
@@ -989,6 +1002,16 @@
   ],
   "mtime": 1795880440
  },
+ "/assets/casts/cropped/50_lirinel_vrc.jpg": {
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   400
+  ],
+  "mtime": 1795911034
+ },
  "/assets/casts/icon/01_naitii.jpg": {
   "widths": [
    96,
@@ -1427,6 +1450,16 @@
    500
   ],
   "mtime": 1795880440
+ },
+ "/assets/casts/icon/50_lirinel_vrc.jpg": {
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   500
+  ],
+  "mtime": 1795911034
  },
  "/assets/gallery/2026-03-03_grand-open.jpg": {
   "widths": [

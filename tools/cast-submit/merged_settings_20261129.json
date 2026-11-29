@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedBy": "merge from submissions 2 (2026-11-29)",
+  "generatedBy": "merge from submissions (2026-11-29 09:10)",
   "members": [
     {
       "id": 1,
@@ -1864,6 +1864,68 @@
       },
       "submittedAt": "2026-11-28 23:57:32",
       "submissionId": "S20261128235732-44-v1",
+      "status": "submitted"
+    },
+    {
+      "id": 45,
+      "name": "リリネル",
+      "twitter": "@lirinel_vrc",
+      "generation": 3,
+      "color": "#FFD4B3",
+      "likes": "可愛いものと黄色がすき♡",
+      "message": "精一杯楽しんで貰えるように頑張るから、いっぱい会いに来てね～",
+      "image": "/assets/casts/50_lirinel_vrc.jpg",
+      "files": {
+        "main": "public/assets/casts/50_lirinel_vrc.jpg",
+        "cropped": "public/assets/casts/cropped/50_lirinel_vrc.jpg",
+        "icon": "public/assets/casts/icon/50_lirinel_vrc.jpg"
+      },
+      "crops": {
+        "main": {
+          "source": "custom",
+          "rect": {
+            "x": 633,
+            "y": 446,
+            "w": 2765,
+            "h": 1555
+          },
+          "output": {
+            "w": 1200,
+            "h": 675,
+            "format": "jpg"
+          }
+        },
+        "cropped": {
+          "source": "common",
+          "rect": {
+            "x": 0,
+            "y": 298,
+            "w": 2160,
+            "h": 2700
+          },
+          "output": {
+            "w": 400,
+            "h": 500,
+            "format": "jpg"
+          }
+        },
+        "icon": {
+          "source": "custom",
+          "rect": {
+            "x": 310,
+            "y": 381,
+            "w": 1577,
+            "h": 1577
+          },
+          "output": {
+            "w": 500,
+            "h": 500,
+            "format": "jpg"
+          }
+        }
+      },
+      "submittedAt": "2026-11-29 01:07:08",
+      "submissionId": "S20261129010708-45-v1",
       "status": "submitted"
     }
   ]

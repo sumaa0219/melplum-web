@@ -394,6 +394,13 @@ export const castMembers: CastMember[] = [
     message: "こんにちは！まるちいです≽^• ༝ •^≼\nちょー楽しい時間にしてみせます >⩊<.ᐟᰔ\nあなたの事、たくさん教えてくださいね！",
     image:   "/assets/casts/49_maruchiii2929.jpg",
   },
+  {
+    id: 45, name: "リリネル", twitter: "@lirinel_vrc",
+    generation: 3, color: "#FFD4B3",
+    likes:   "可愛いものと黄色がすき♡",
+    message: "精一杯楽しんで貰えるように頑張るから、いっぱい会いに来てね～",
+    image:   "/assets/casts/50_lirinel_vrc.jpg",
+  },
 ];
 
 
