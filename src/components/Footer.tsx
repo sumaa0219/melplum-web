@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import Link from "next/link";
 import MelplumLogo from "./MelplumLogo";
 
@@ -33,7 +34,7 @@ export default function Footer() {
             <p className="text-sm text-choco-medium text-center md:text-left max-w-[220px] leading-relaxed">
               ここに集まる、ここから繋がる。
               <br />
-              VRChatで毎週火曜日 22:00〜🌸
+              VRChatで毎週火曜日 22:00〜<Icon name="blossom" />
             </p>
           </div>
 
@@ -65,7 +66,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="btn-secondary text-sm text-center px-4 py-2.5"
             >
-              🌐 VRChat Group
+              <Icon name="globe" /> VRChat Group
             </a>
             <a
               href="https://x.com/melplum_vrc"
@@ -81,7 +82,7 @@ export default function Footer() {
         <div className="section-divider my-8" />
 
         <p className="text-center text-xs text-choco-medium/70">
-          © 2026 めるぷらむ All rights reserved. 🎀
+          © 2026 めるぷらむ All rights reserved. <Icon name="ribbon" />
         </p>
       </div>
     </footer>

@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -75,7 +76,7 @@ const faqs = [
   },
   {
     q: "ローテーション最後の写真タイムはどんな形式ですか？",
-    a: "そのローテーションで一緒だったキャスト＆ゲスト全員で集合写真を撮影します。素敵な思い出になりますよ🌸",
+    a: "そのローテーションで一緒だったキャスト＆ゲスト全員で集合写真を撮影します。素敵な思い出になりますよ",
   },
   {
     q: "VRChat初心者でも参加できますか？",
@@ -101,7 +102,7 @@ export default function RulesPage() {
           </h1>
           <div className="section-divider" />
           <p className="text-choco-medium mt-4">
-            みんなが楽しく過ごせるよう、ルールをご確認ください 🎀
+            みんなが楽しく過ごせるよう、ルールをご確認ください <Icon name="ribbon" />
           </p>
         </div>
 
@@ -114,7 +115,7 @@ export default function RulesPage() {
               style={{ backgroundColor: bg, borderColor: "#FFC4D640" }}
             >
               <div className="flex items-start gap-3">
-                <span className="text-3xl mt-0.5 shrink-0">{icon}</span>
+                <span className="text-3xl mt-0.5 shrink-0 text-choco-medium"><Icon name={icon} /></span>
                 <div>
                   <h3 className="font-bold text-choco-dark mb-1 text-sm">
                     {title}
@@ -134,7 +135,7 @@ export default function RulesPage() {
         {/* FAQ */}
         <div className="cafe-card mb-10">
           <h2 className="text-xl font-bold text-choco-dark mb-6 flex items-center gap-2">
-            <span className="text-2xl">❓</span> よくある質問（Q&A）
+            <span className="text-2xl"><Icon name="question" /></span> よくある質問（Q&A）
           </h2>
           <div className="space-y-5">
             {faqs.map(({ q, a }) => (
@@ -169,7 +170,7 @@ export default function RulesPage() {
           style={{ background: "linear-gradient(135deg, #FFF0F5, #F5F0FF)" }}
         >
           <p className="text-choco-dark font-bold mb-2">
-            ⚠️ ルールに関するご質問・ご不明点
+            <Icon name="warning" /> ルールに関するご質問・ご不明点
           </p>
           <p className="text-sm text-choco-medium mb-4">
             公式X (<span className="font-bold">@melplum_vrc</span>)
@@ -188,10 +189,10 @@ export default function RulesPage() {
         {/* Navigation */}
         <div className="flex flex-wrap justify-center gap-4">
           <Link href="/about" className="btn-secondary">
-            📅 イベント概要を見る
+            <Icon name="calendar" /> イベント概要を見る
           </Link>
           <Link href="/cast" className="btn-primary">
-            ✨ キャストを見る
+            <Icon name="sparkle" /> キャストを見る
           </Link>
         </div>
       </div>

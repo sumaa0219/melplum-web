@@ -50,16 +50,30 @@
     transform: translateY(-2px);
   }
 
+  /* 見出し下の飾り（梅の花＋グラデーションの線） */
   .section-divider {
-    height: 3px;
-    background: linear-gradient(to right, #FFC4D6, #D8B4F8, #FFC4D6);
-    border-radius: 99px;
-    width: 80px;
+    height: 20px;
+    width: 160px;
     margin: 0.5rem auto 0;
+    background: url("/assets/decor/divider.svg") center / contain no-repeat;
+  }
+
+  /* 梅とキラキラの薄い地模様 */
+  .bg-pattern {
+    background-image: url("/assets/decor/pattern.svg");
+    background-size: 220px 220px;
   }
 
   .hero-bg {
-    background: linear-gradient(160deg, #FFFBF7 0%, #FFE8F0 50%, #EEE0FF 100%);
+    background:
+      url("/assets/decor/pattern.svg") 0 0 / 220px 220px,
+      linear-gradient(160deg, #FFFBF7 0%, #FFE8F0 50%, #EEE0FF 100%);
+  }
+
+  /* 角に添える梅の小枝 */
+  .sprig {
+    background: url("/assets/decor/sprig.svg") center / contain no-repeat;
+    pointer-events: none;
   }
 }
 

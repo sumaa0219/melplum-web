@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import Image from "next/image";
 import Link from "next/link";
 import MediaFrame from "@/components/MediaFrame";
@@ -9,30 +10,28 @@ export default function HomePage() {
     <>
       {/* ===== HERO ===== */}
       <section className="hero-bg min-h-[92vh] flex flex-col items-center justify-center px-4 py-20 relative overflow-hidden">
+        {/* 梅の小枝の角飾り */}
+        <div className="sprig absolute -top-2 -left-4 w-40 h-32 md:w-56 md:h-44 opacity-70 -scale-y-100" aria-hidden />
+        <div className="sprig absolute -bottom-2 -right-4 w-40 h-32 md:w-56 md:h-44 opacity-70 -scale-x-100" aria-hidden />
+
         {/* Floating decorations */}
-        <div className="absolute top-12 left-8 text-5xl float-anim opacity-50 select-none">
-          🍰
-        </div>
         <div className="absolute top-24 right-10 text-4xl float-anim-2 opacity-50 select-none">
-          🎀
+          <Icon name="ribbon" />
         </div>
         <div className="absolute bottom-24 left-16 text-3xl float-anim-3 opacity-50 select-none">
-          🍓
-        </div>
-        <div className="absolute bottom-16 right-16 text-4xl float-anim opacity-50 select-none">
-          ✨
+          <Icon name="strawberry" />
         </div>
         <div className="absolute top-1/2 left-4 text-2xl float-anim-2 opacity-30 select-none">
-          🌸
+          <Icon name="blossom" />
         </div>
         <div className="absolute top-1/3 right-4 text-2xl float-anim-3 opacity-30 select-none">
-          💜
+          <Icon name="heart" />
         </div>
         <div className="absolute top-8 right-1/3 text-3xl float-anim opacity-30 select-none">
-          🍪
+          <Icon name="cookie" />
         </div>
         <div className="absolute bottom-8 left-1/3 text-3xl float-anim-2 opacity-30 select-none">
-          🍮
+          <Icon name="pudding" />
         </div>
 
         <div className="max-w-3xl mx-auto text-center z-10 w-full">
@@ -55,7 +54,7 @@ export default function HomePage() {
           <div className="flex flex-wrap justify-center gap-3 mb-10">
             <div className="bg-white/80 border-2 border-pink-sweet rounded-[16px] px-5 py-3 shadow-sm backdrop-blur-sm">
               <p className="text-[10px] text-pink-hot font-bold uppercase tracking-widest">
-                ☕ Café
+                <Icon name="cup" /> Café
               </p>
               <p className="text-sm font-bold text-choco-dark">
                 第1・3・4 火曜日
@@ -66,13 +65,13 @@ export default function HomePage() {
                 className="text-[10px] font-bold uppercase tracking-widest"
                 style={{ color: "#9B59B6" }}
               >
-                🍸 Bar
+                <Icon name="cocktail" /> Bar
               </p>
               <p className="text-sm font-bold text-choco-dark">第2・5 火曜日</p>
             </div>
             <div className="bg-pink-sweet/70 border-2 border-pink-hot/40 rounded-[16px] px-5 py-3 shadow-sm">
               <p className="text-[10px] text-choco-medium font-bold uppercase tracking-widest">
-                🕙 Every Week
+                <Icon name="clock" /> Every Week
               </p>
               <p className="text-sm font-bold text-choco-dark">
                 火曜日 22:00〜
@@ -83,10 +82,10 @@ export default function HomePage() {
           {/* CTA Buttons */}
           <div className="flex flex-wrap justify-center gap-3">
             <Link href="/rules" className="btn-primary text-sm">
-              📋 参加方法・ルール
+              <Icon name="clipboard" /> 参加方法・ルール
             </Link>
             <Link href="/cast" className="btn-secondary text-sm">
-              ✨ キャスト一覧
+              <Icon name="sparkle" /> キャスト一覧
             </Link>
             <a
               href="https://vrchat.com/home/group/grp_0b78cf5a-d558-44f4-b03c-1ce77d703ea9"
@@ -94,7 +93,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="btn-secondary text-sm"
             >
-              🌐 VRChat Group
+              <Icon name="globe" /> VRChat Group
             </a>
             <a
               href="https://x.com/melplum_vrc"
@@ -138,30 +137,40 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                icon: "🍵",
+                icon: "/assets/features/talk.svg",
+                alt: "並んだ3客のティーカップのイラスト",
                 title: "1:2でまったりおしゃべり",
                 desc: "キャスト1人にゲスト2名のアットホームなローテーション形式（1ローテ15分）。ゆっくり・気軽にお話しできます。",
                 color: "#FFF0F5",
               },
               {
-                icon: "🎭",
+                icon: "/assets/features/cafebar.svg",
+                alt: "昼のカフェのティーカップと夜のBarのカクテルグラスのイラスト",
                 title: "カフェ＆Barの2つの世界観",
                 desc: "可愛くポップなカフェ空間と、少しシックで落ち着いたBar空間の2つの雰囲気でお楽しみいただけます。",
                 color: "#F5F0FF",
               },
               {
-                icon: "🌸",
+                icon: "/assets/features/community.svg",
+                alt: "寄り添って咲く梅の枝のイラスト",
                 title: "初めてでも安心のコミュニティ",
                 desc: "VRChat初心者大歓迎！アバター「プラム」好きが集まり、交流の輪が広がる温かい場所です。",
                 color: "#FFF5F0",
               },
-            ].map(({ icon, title, desc, color }) => (
+            ].map(({ icon, alt, title, desc, color }) => (
               <div
                 key={title}
                 className="cafe-card text-center"
                 style={{ backgroundColor: color, borderColor: "#FFC4D6" }}
               >
-                <div className="text-5xl mb-4">{icon}</div>
+                <Image
+                  src={icon}
+                  alt={alt}
+                  width={140}
+                  height={120}
+                  unoptimized
+                  className="mx-auto mb-4 h-28 w-auto transition-transform duration-300 hover:-translate-y-1"
+                />
                 <h3 className="text-base font-bold text-choco-dark mb-3">
                   {title}
                 </h3>
@@ -175,7 +184,7 @@ export default function HomePage() {
       </section>
 
       {/* ===== EVENT SNAPS ===== */}
-      <section className="py-16 px-4 bg-cream">
+      <section className="py-16 px-4 bg-cream bg-pattern">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-xs text-pink-hot font-bold tracking-widest uppercase mb-1">
@@ -186,7 +195,7 @@ export default function HomePage() {
             </h2>
             <div className="section-divider" />
             <p className="text-sm text-choco-medium mt-3">
-              毎週火曜日、みんなで楽しいひとときを過ごしています 📸
+              毎週火曜日、みんなで楽しいひとときを過ごしています <Icon name="camera" />
             </p>
           </div>
 
@@ -242,7 +251,7 @@ export default function HomePage() {
 
           <div className="text-center">
             <Link href="/gallery" className="btn-secondary text-sm">
-              📸 ギャラリーをもっと見る →
+              <Icon name="camera" /> ギャラリーをもっと見る →
             </Link>
           </div>
         </div>
@@ -265,7 +274,7 @@ export default function HomePage() {
             <div className="bg-white rounded-[20px] border-2 border-pink-sweet p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-12 h-12 rounded-full bg-pink-sweet/40 flex items-center justify-center text-2xl">
-                  ☕
+                  <Icon name="cup" />
                 </div>
                 <div>
                   <h3 className="font-bold text-choco-dark text-lg">
@@ -277,7 +286,7 @@ export default function HomePage() {
                 </div>
               </div>
               <p className="text-sm text-choco-medium leading-relaxed">
-                「カフェめるぷらむ」として可愛いポップなカフェ空間で開催！スイーツモチーフの世界観をお楽しみください🍰
+                「カフェめるぷらむ」として可愛いポップなカフェ空間で開催！スイーツモチーフの世界観をお楽しみください<Icon name="cake" />
               </p>
             </div>
 
@@ -287,7 +296,7 @@ export default function HomePage() {
                   className="w-12 h-12 rounded-full flex items-center justify-center text-2xl"
                   style={{ background: "#D8B4F840" }}
                 >
-                  🍸
+                  <Icon name="cocktail" />
                 </div>
                 <div>
                   <h3 className="font-bold text-choco-dark text-lg">Bar営業</h3>
@@ -297,21 +306,21 @@ export default function HomePage() {
                 </div>
               </div>
               <p className="text-sm text-choco-medium leading-relaxed">
-                少しシックで落ち着いたBar空間での開催。ゆったりとした雰囲気の中で会話を楽しみましょう✨
+                少しシックで落ち着いたBar空間での開催。ゆったりとした雰囲気の中で会話を楽しみましょう<Icon name="sparkle" />
               </p>
             </div>
           </div>
 
           <div className="text-center">
             <Link href="/about" className="btn-primary">
-              📅 タイムスケジュール詳細を見る
+              <Icon name="calendar" /> タイムスケジュール詳細を見る
             </Link>
           </div>
         </div>
       </section>
 
       {/* ===== VIDEO ===== */}
-      <section className="py-16 px-4 bg-cream">
+      <section className="py-16 px-4 bg-cream bg-pattern">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-xs text-pink-hot font-bold tracking-widest uppercase mb-1">
@@ -322,7 +331,7 @@ export default function HomePage() {
             </h2>
             <div className="section-divider" />
             <p className="text-sm text-choco-medium mt-3">
-              イベントの様子を動画でもお届けします 🎬
+              イベントの様子を動画でもお届けします <Icon name="film" />
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-4">
@@ -379,14 +388,14 @@ export default function HomePage() {
         }}
       >
         <div className="max-w-2xl mx-auto text-center">
-          <div className="text-4xl mb-4">🎀</div>
+          <div className="text-4xl mb-4"><Icon name="ribbon" /></div>
           <h2 className="text-2xl md:text-3xl font-kiwi font-bold text-choco-dark mb-4">
             一緒に楽しみましょう！
           </h2>
           <p className="text-choco-medium leading-relaxed mb-8">
             VRChatのグループに参加して最新情報をチェック！
             <br />
-            公式Xもフォローしてお知らせをお受け取りください🌸
+            公式Xもフォローしてお知らせをお受け取りください<Icon name="blossom" />
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
@@ -395,7 +404,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="btn-primary"
             >
-              🌐 VRChat Groupに参加する
+              <Icon name="globe" /> VRChat Groupに参加する
             </a>
             <a
               href="https://x.com/melplum_vrc"

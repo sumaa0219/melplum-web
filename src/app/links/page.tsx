@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -40,7 +41,7 @@ export default function LinksPage() {
           <p className="text-xs text-pink-hot font-bold tracking-widest uppercase mb-1">✦ Links ✦</p>
           <h1 className="text-3xl md:text-4xl font-kiwi font-bold text-choco-dark">リンク集</h1>
           <div className="section-divider" />
-          <p className="text-choco-medium mt-4">めるぷらむ関連リンクはこちらから 🌸</p>
+          <p className="text-choco-medium mt-4">めるぷらむ関連リンクはこちらから <Icon name="blossom" /></p>
         </div>
 
         {/* External Links */}
@@ -58,7 +59,7 @@ export default function LinksPage() {
                 className="w-14 h-14 rounded-full flex items-center justify-center text-2xl font-bold shadow-sm shrink-0"
                 style={{ background: `linear-gradient(135deg, ${border}, #D8B4F8)`, color: "white" }}
               >
-                {icon}
+                <Icon name={icon} className="w-7 h-7" />
               </div>
               <div className="flex-1 min-w-0">
                 <h3 className="font-bold text-choco-dark group-hover:text-pink-hot transition text-base">{title}</h3>
@@ -71,7 +72,7 @@ export default function LinksPage() {
 
         {/* Internal Links */}
         <div className="cafe-card">
-          <h2 className="font-bold text-choco-dark text-base mb-5 text-center">📌 サイト内リンク</h2>
+          <h2 className="font-bold text-choco-dark text-base mb-5 text-center"><Icon name="pin" /> サイト内リンク</h2>
           <div className="grid grid-cols-2 gap-3">
             {internalLinks.map(({ href, icon, label }) => (
               <Link
@@ -79,7 +80,7 @@ export default function LinksPage() {
                 href={href}
                 className="flex items-center gap-2 bg-pink-sweet/20 hover:bg-pink-sweet/40 transition rounded-[14px] p-4 text-sm font-bold text-choco-dark group"
               >
-                <span>{icon}</span>
+                <Icon name={icon} />
                 <span className="group-hover:text-pink-hot transition">{label}</span>
               </Link>
             ))}
@@ -89,9 +90,9 @@ export default function LinksPage() {
         {/* Bottom badge */}
         <div className="text-center mt-10">
           <div className="inline-flex items-center gap-2 bg-pink-sweet/30 text-choco-dark text-xs font-bold px-4 py-2 rounded-full">
-            <span>🎀</span>
+            <span><Icon name="ribbon" /></span>
             <span>VRChat 毎週火曜日 22:00〜開催</span>
-            <span>🎀</span>
+            <span><Icon name="ribbon" /></span>
           </div>
         </div>
       </div>

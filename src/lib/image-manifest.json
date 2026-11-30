@@ -130,9 +130,11 @@
    256,
    384,
    640,
-   675
+   828,
+   1080,
+   1200
   ],
-  "mtime": 1791248218
+  "mtime": 1796016482
  },
  "/assets/casts/13_nyantzer.jpg": {
   "widths": [
@@ -190,9 +192,11 @@
    256,
    384,
    640,
-   675
+   828,
+   1080,
+   1200
   ],
-  "mtime": 1791248350
+  "mtime": 1796016482
  },
  "/assets/casts/19_osayu.jpg": {
   "widths": [
@@ -327,9 +331,11 @@
    256,
    384,
    640,
-   655
+   828,
+   1080,
+   1200
   ],
-  "mtime": 1791248828
+  "mtime": 1796016482
  },
  "/assets/casts/32_gvnya.jpg": {
   "widths": [
@@ -349,9 +355,11 @@
    256,
    384,
    640,
-   655
+   828,
+   1080,
+   1200
   ],
-  "mtime": 1791248930
+  "mtime": 1796016482
  },
  "/assets/casts/35_nankotsuu.jpg": {
   "widths": [
@@ -360,9 +368,11 @@
    256,
    384,
    640,
-   655
+   828,
+   1080,
+   1200
   ],
-  "mtime": 1791248980
+  "mtime": 1796016482
  },
  "/assets/casts/36_zaki8854.jpg": {
   "widths": [
@@ -666,10 +676,9 @@
    128,
    256,
    384,
-   640,
-   667
+   400
   ],
-  "mtime": 1791248218
+  "mtime": 1796016482
  },
  "/assets/casts/cropped/13_nyantzer.jpg": {
   "widths": [
@@ -718,9 +727,9 @@
    128,
    256,
    384,
-   565
+   400
   ],
-  "mtime": 1791248350
+  "mtime": 1796016482
  },
  "/assets/casts/cropped/19_osayu.jpg": {
   "widths": [
@@ -828,9 +837,9 @@
    128,
    256,
    384,
-   635
+   400
   ],
-  "mtime": 1791248828
+  "mtime": 1796016482
  },
  "/assets/casts/cropped/32_gvnya.jpg": {
   "widths": [
@@ -848,9 +857,9 @@
    128,
    256,
    384,
-   608
+   400
   ],
-  "mtime": 1791248930
+  "mtime": 1796016482
  },
  "/assets/casts/cropped/35_nankotsuu.jpg": {
   "widths": [
@@ -858,9 +867,9 @@
    128,
    256,
    384,
-   560
+   400
   ],
-  "mtime": 1791248980
+  "mtime": 1796016482
  },
  "/assets/casts/cropped/36_zaki8854.jpg": {
   "widths": [
@@ -1117,9 +1126,9 @@
    128,
    256,
    384,
-   544
+   500
   ],
-  "mtime": 1791248218
+  "mtime": 1796016482
  },
  "/assets/casts/icon/13_nyantzer.jpg": {
   "widths": [
@@ -1167,9 +1176,9 @@
    128,
    256,
    384,
-   435
+   500
   ],
-  "mtime": 1791248350
+  "mtime": 1796016482
  },
  "/assets/casts/icon/19_osayu.jpg": {
   "widths": [
@@ -1277,9 +1286,9 @@
    128,
    256,
    384,
-   455
+   500
   ],
-  "mtime": 1791248828
+  "mtime": 1796016482
  },
  "/assets/casts/icon/32_gvnya.jpg": {
   "widths": [
@@ -1297,9 +1306,9 @@
    128,
    256,
    384,
-   558
+   500
   ],
-  "mtime": 1791248930
+  "mtime": 1796016482
  },
  "/assets/casts/icon/35_nankotsuu.jpg": {
   "widths": [
@@ -1307,9 +1316,9 @@
    128,
    256,
    384,
-   455
+   500
   ],
-  "mtime": 1791248980
+  "mtime": 1796016482
  },
  "/assets/casts/icon/36_zaki8854.jpg": {
   "widths": [

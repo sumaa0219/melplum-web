@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import Link from "next/link";
 import Image from "next/image";
 import { castMembers, getCroppedImage, type CastMember } from "@/data/cast";
@@ -122,7 +123,7 @@ export default function CastPage() {
           </h1>
           <div className="section-divider" />
           <p className="text-choco-medium mt-4 text-sm">
-            めるぷらむを彩るキャストたちをご紹介します 🌸
+            めるぷらむを彩るキャストたちをご紹介します <Icon name="blossom" />
           </p>
         </div>
 

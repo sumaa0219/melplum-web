@@ -304,7 +304,7 @@ export const castMembers: CastMember[] = [
   {
     id: 32, name: "なんこつ",        twitter: "@nucotsu",
     generation: 2, color: "#FFD4B3",
-    likes:   "睡眠、写真",
+    likes:   "睡眠、写真、ゲーム",
     message: "みなさんと楽しい時間を過ごせるようにがんばります！",
     image:   "/assets/casts/35_nankotsuu.jpg",
   },

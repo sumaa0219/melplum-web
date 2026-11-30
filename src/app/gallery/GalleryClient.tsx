@@ -1,5 +1,7 @@
 "use client";
 
+import Icon from "@/components/Icon";
+
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import {
@@ -145,7 +147,7 @@ export default function GalleryClient() {
           </h1>
           <div className="section-divider" />
           <p className="text-choco-medium mt-4">
-            めるぷらむの世界をご覧ください 📸
+            めるぷらむの世界をご覧ください <Icon name="camera" />
           </p>
         </div>
 
@@ -153,7 +155,7 @@ export default function GalleryClient() {
         <div className="mb-14">
           <h2 className="text-base font-bold text-choco-dark mb-5 flex items-center gap-2">
             <span className="w-7 h-7 rounded-full bg-pink-sweet/40 flex items-center justify-center text-sm">
-              🎨
+              <Icon name="palette" />
             </span>
             オフィシャルアート
           </h2>
@@ -181,7 +183,7 @@ export default function GalleryClient() {
         {/* ── Photos ── */}
         <h2 className="text-base font-bold text-choco-dark mb-5 flex items-center gap-2">
           <span className="w-7 h-7 rounded-full bg-pink-sweet/40 flex items-center justify-center text-sm">
-            📷
+            <Icon name="camera" />
           </span>
           イベントの様子
         </h2>
@@ -201,7 +203,7 @@ export default function GalleryClient() {
                   : "bg-white border-2 border-pink-sweet/50 text-choco-medium hover:border-pink-hot/60 hover:text-choco-dark"
               }`}
             >
-              <span>{icon}</span> {label}
+              <Icon name={icon} /> {label}
             </button>
           ))}
         </div>
@@ -239,7 +241,7 @@ export default function GalleryClient() {
           style={{ background: "linear-gradient(135deg, #FFE8F0, #EEE0FF)" }}
         >
           <p className="text-lg font-bold text-choco-dark mb-2">
-            📷 最新のイベント写真はこちら
+            <Icon name="camera" /> 最新のイベント写真はこちら
           </p>
           <p className="text-sm text-choco-medium mb-6">
             公式X (<span className="font-bold">@melplum_vrc</span>)

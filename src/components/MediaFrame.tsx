@@ -1,3 +1,4 @@
+import Icon, { resolveIcon } from "@/components/Icon";
 import Image from "next/image";
 
 type MediaFrameProps = {
@@ -43,7 +44,7 @@ export default function MediaFrame({
       {/* Badge */}
       {badge && (
         <div className="absolute top-2.5 left-2.5 z-20 bg-white/90 backdrop-blur-sm text-choco-dark text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm border border-pink-sweet/20 select-none">
-          {badge}
+          <BadgeLabel text={badge} />
         </div>
       )}
 
@@ -80,7 +81,7 @@ export default function MediaFrame({
               </>
             ) : (
               <>
-                <span className="text-4xl opacity-20">{info.icon}</span>
+                <span className="text-4xl opacity-30 text-choco-medium"><Icon name={info.icon} /></span>
                 <p className="text-xs font-bold text-choco-medium/50">
                   {label ?? info.text}
                 </p>
@@ -112,5 +113,17 @@ export default function MediaFrame({
         </p>
       )}
     </div>
+  );
+}
+
+/** "☕ カフェ" のような先頭の絵文字をアイコンに置き換えて表示する */
+function BadgeLabel({ text }: { text: string }) {
+  const [head, ...rest] = text.split(" ");
+  if (!resolveIcon(head)) return <>{text}</>;
+  return (
+    <span className="inline-flex items-center gap-1">
+      <Icon name={head} className="w-3.5 h-3.5 text-choco-medium" />
+      {rest.join(" ")}
+    </span>
   );
 }

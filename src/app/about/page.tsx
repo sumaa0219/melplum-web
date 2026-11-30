@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -60,7 +61,7 @@ export default function AboutPage() {
         {/* Basic Info */}
         <div className="cafe-card mb-8">
           <h2 className="text-xl font-bold text-choco-dark mb-6 flex items-center gap-2">
-            <span className="text-2xl">📋</span> 基本情報
+            <span className="text-2xl"><Icon name="clipboard" /></span> 基本情報
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[
@@ -91,7 +92,7 @@ export default function AboutPage() {
           <div className="cafe-card">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-14 h-14 rounded-full bg-pink-sweet/40 flex items-center justify-center text-3xl">
-                ☕
+                <Icon name="cup" />
               </div>
               <div>
                 <h2 className="text-lg font-bold text-choco-dark">
@@ -106,7 +107,7 @@ export default function AboutPage() {
               「カフェめるぷらむ」として開催。可愛くポップなカフェ空間でほっこりお話し♪スイーツモチーフの世界観をお楽しみください。
             </p>
             <div className="bg-pink-sweet/20 rounded-[12px] p-3 text-xs text-choco-medium font-bold">
-              🎀 スイーツ・カフェテーマの可愛い空間
+              <Icon name="ribbon" /> スイーツ・カフェテーマの可愛い空間
             </div>
           </div>
 
@@ -116,7 +117,7 @@ export default function AboutPage() {
                 className="w-14 h-14 rounded-full flex items-center justify-center text-3xl"
                 style={{ background: "#D8B4F840" }}
               >
-                🍸
+                <Icon name="cocktail" />
               </div>
               <div>
                 <h2 className="text-lg font-bold text-choco-dark">Bar営業</h2>
@@ -132,7 +133,7 @@ export default function AboutPage() {
               className="rounded-[12px] p-3 text-xs text-choco-medium font-bold"
               style={{ background: "#D8B4F820" }}
             >
-              ✨ シックで落ち着いた大人の空間
+              <Icon name="sparkle" /> シックで落ち着いた大人の空間
             </div>
           </div>
         </div>
@@ -140,7 +141,7 @@ export default function AboutPage() {
         {/* Rotation System */}
         <div className="cafe-card mb-8">
           <h2 className="text-xl font-bold text-choco-dark mb-6 flex items-center gap-2">
-            <span className="text-2xl">🔄</span> 交流スタイル
+            <span className="text-2xl"><Icon name="refresh" /></span> 交流スタイル
           </h2>
           <div className="grid sm:grid-cols-3 gap-4">
             {[
@@ -164,7 +165,7 @@ export default function AboutPage() {
                 key={title}
                 className="text-center bg-pink-sweet/10 rounded-[16px] p-4"
               >
-                <div className="text-3xl mb-2">{icon}</div>
+                <div className="text-3xl mb-2 text-choco-medium"><Icon name={icon} /></div>
                 <h3 className="font-bold text-choco-dark text-sm mb-1">
                   {title}
                 </h3>
@@ -179,7 +180,7 @@ export default function AboutPage() {
         {/* Time Schedule */}
         <div className="cafe-card mb-8">
           <h2 className="text-xl font-bold text-choco-dark mb-6 flex items-center gap-2">
-            <span className="text-2xl">🕙</span> 当日のタイムスケジュール
+            <span className="text-2xl"><Icon name="clock" /></span> 当日のタイムスケジュール
             <span className="text-xs font-normal text-choco-medium bg-pink-sweet/30 px-2 py-1 rounded-full">
               カフェ営業時
             </span>
@@ -191,7 +192,7 @@ export default function AboutPage() {
                 className="flex items-center gap-4 rounded-[12px] p-3"
                 style={{ background: `${accent}25` }}
               >
-                <span className="text-xl min-w-[28px] text-center">{icon}</span>
+                <span className="text-xl min-w-[28px] text-center text-choco-medium"><Icon name={icon} /></span>
                 <span
                   className="text-xs font-bold min-w-[105px] shrink-0"
                   style={{ color: "#FF99B8" }}
@@ -209,7 +210,7 @@ export default function AboutPage() {
         {/* World Links */}
         <div className="cafe-card mb-10">
           <h2 className="text-xl font-bold text-choco-dark mb-4 flex items-center gap-2">
-            <span className="text-2xl">🌐</span> ワールド情報
+            <span className="text-2xl"><Icon name="globe" /></span> ワールド情報
           </h2>
           <p className="text-sm text-choco-medium mb-5">
             当日のワールドリンクは公式XまたはVRChatグループからご確認ください。
@@ -221,7 +222,7 @@ export default function AboutPage() {
               rel="noopener noreferrer"
               className="flex items-center gap-3 bg-pink-sweet/15 hover:bg-pink-sweet/30 transition rounded-[14px] p-4 group"
             >
-              <span className="text-2xl">🏠</span>
+              <span className="text-2xl"><Icon name="house" /></span>
               <div>
                 <p className="font-bold text-choco-dark text-sm group-hover:text-pink-hot transition">
                   VRChat グループ
@@ -248,10 +249,10 @@ export default function AboutPage() {
         {/* Navigation */}
         <div className="flex flex-wrap justify-center gap-4">
           <Link href="/rules" className="btn-primary">
-            📋 参加ルールを確認する
+            <Icon name="clipboard" /> 参加ルールを確認する
           </Link>
           <Link href="/cast" className="btn-secondary">
-            ✨ キャストを見る
+            <Icon name="sparkle" /> キャストを見る
           </Link>
         </div>
       </div>

@@ -1,5 +1,7 @@
 "use client";
 
+import Icon from "@/components/Icon";
+
 import { useMemo } from "react";
 
 type EventType = "cafe" | "bar";
@@ -117,11 +119,11 @@ export default function NextEventBanner() {
             background: isCafe ? "#FF5599" : "#7C3AED",
           }}
         >
-          <span className="text-3xl">{isCafe ? "☕" : "🍸"}</span>
+          <span className="text-3xl text-choco-medium"><Icon name={isCafe ? "cup" : "cocktail"} /></span>
           <span className="text-xl md:text-2xl font-kiwi font-bold text-white tracking-wide">
             {isCafe ? "カフェ" : "バー"}
           </span>
-          <span className="text-3xl">{isCafe ? "☕" : "🍸"}</span>
+          <span className="text-3xl text-choco-medium"><Icon name={isCafe ? "cup" : "cocktail"} /></span>
         </div>
 
         <p className="text-xs text-choco-medium mt-3 font-medium">

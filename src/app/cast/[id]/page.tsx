@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -157,7 +158,7 @@ export default async function CastMemberPage({
 
             <div className="rounded-[16px] border-2 border-pink-sweet/30 p-4 mb-6">
               <p className="text-xs font-bold text-choco-medium mb-2">
-                ♡ 好きなこと・もの
+                <Icon name="heart" /> 好きなこと・もの
               </p>
               <p className="text-sm text-choco-dark leading-relaxed">
                 {member.likes}
@@ -186,7 +187,7 @@ export default async function CastMemberPage({
               className="text-base font-bold mb-5 flex items-center gap-2"
               style={{ color: genColor }}
             >
-              🎬 紹介動画
+              <Icon name="film" /> 紹介動画
             </h2>
             <div className="flex flex-col gap-8">
               {videos.map((v) => (
